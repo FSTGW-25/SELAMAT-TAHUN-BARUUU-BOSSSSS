@@ -1,0 +1,20 @@
+PAKET HAPPY NEW YEAR 2027 — VERSI BOSSS
+
+Isi paket:
+1. Happy_New_Year_2027_Revisi.html — halaman interaktif dengan 20 pesan yang Anda berikan.
+2. Video_New_Year_BOSSS.mp4 — video asli dengan tulisan “Happy New Year to All” diganti menjadi “HAPPY NEW YEAR BOSSS”.
+
+Perubahan:
+- 20 simbol pada slide terakhir sekarang menampilkan 20 referensi ayat dan pesan pengharapan dari Anda.
+- Teks lama pada video “Happy New Year to All” diganti menjadi “HAPPY NEW YEAR BOSSS”.
+- Judul pertunjukan kembang api juga menjadi “HAPPY NEW YEAR BOSSS”.
+- Kembang api diperbanyak, warna dibuat lebih beragam, dan partikel diberi jejak cahaya serta gerak jatuh agar tampil lebih hidup.
+
+Cara membuka:
+1. Ekstrak semua file dari ZIP ke satu folder.
+2. Buka Happy_New_Year_2027_Revisi.html melalui Chrome atau browser.
+3. Klik tombol navigasi untuk berpindah slide dan memulai pertunjukan kembang api.
+4. Jika ingin musik latar tambahan, letakkan file “Tahun Baru 1.mp3” di folder yang sama. File MP3 tersebut tidak termasuk dalam paket yang diunggah.
+
+
+PEMBARUAN AYAT: Setiap simbol pada slide akhir membuka referensi, isi ayat lengkap dalam terjemahan bebas bahasa Indonesia, dan pesan renungan yang diberikan. Beberapa ayat memakai rentang lebih dari satu ayat; seluruh rentang dicantumkan.
